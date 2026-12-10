@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Virginia Mountain Realty · Homes & Land in the Blue Ridge · Hillsville, VA</title>
+<meta name="description" content="Virginia Mountain Realty in Hillsville, VA. Homes, land and mountain-view properties across Carroll, Grayson and the Blue Ridge Parkway. Call 276-728-SELL.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 26 12 10l6 9 4-5 8 12z' fill='%23823C95'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1b1622; --ink-2:#4a4256; --paper:#faf7f2; --mist:#efe9f2;
+  --plum:#823C95; --plum-deep:#4b1f59; --dusk:#2a1736; --gold:#e8b86a;
+  --radius:22px; --shadow:0 20px 60px -20px rgba(43,16,58,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.01em}
+.eyebrow{font:600 13px/1 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--plum)}
+.btn{display:inline-flex;align-items:center;gap:.6em;padding:15px 26px;border-radius:999px;font-weight:600;
+  text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s;will-change:transform}
+.btn-primary{background:var(--gold);color:var(--dusk);box-shadow:0 10px 30px -8px rgba(232,184,106,.7)}
+.btn-primary:hover{box-shadow:0 16px 40px -8px rgba(232,184,106,.9)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff;backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(250,247,242,.9);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:10px;font:700 19px/1 Fraunces,serif;text-decoration:none;color:#fff;transition:color .3s}
+header.solid .brand{color:var(--ink)}
+.brand svg{width:30px;height:30px}
+.nav ul{display:flex;gap:28px;list-style:none}
+.nav ul a{color:#fff;text-decoration:none;font-weight:500;font-size:15px;opacity:.9;transition:color .3s}
+header.solid .nav ul a{color:var(--ink)}
+.nav .call{padding:10px 18px;font-size:15px;white-space:nowrap}
+@media (max-width:860px){.nav .call{display:none}}
+@media (max-width:860px){.nav ul{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;color:#fff;overflow:hidden;isolation:isolate;
+  background:linear-gradient(180deg,#2a1736 0%,#5a2a6b 45%,#c9779a 78%,#f1b98a 100%)}
+.hero-photo{position:absolute;inset:0;z-index:-3;background:url("https://idx-acnt-ihouseprd.b-cdn.net/AR862333/file_manager/banner/banner_image_original_1481834688.jpg") center/cover;
+  opacity:.32;mix-blend-mode:luminosity;transform:scale(1.08)}
+#ridges{position:absolute;inset:0;z-index:-2;width:100%;height:100%;display:block}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:45%;z-index:-1;background:linear-gradient(transparent,rgba(27,14,34,.78))}
+.hero-inner{padding:140px 0 clamp(60px,10vh,110px)}
+.hero h1{font-size:clamp(44px,8.2vw,112px);max-width:12ch;text-shadow:0 4px 40px rgba(20,6,28,.4)}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p{max-width:540px;margin:22px 0 34px;font-size:clamp(17px,2vw,20px);opacity:.92}
+.hero .eyebrow{color:var(--gold);margin-bottom:18px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px}
+.areas-strip{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:46px;font-size:14px;opacity:.85}
+.areas-strip span::before{content:"▲ ";color:var(--gold);font-size:10px;vertical-align:2px}
+
+/* sections */
+section{padding:clamp(80px,12vw,140px) 0}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.head{max-width:640px;margin-bottom:54px}
+.head h2{font-size:clamp(34px,5vw,58px);margin-top:12px}
+.head p{color:var(--ink-2);margin-top:16px}
+
+/* paths */
+.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.path{position:relative;padding:34px;border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);
+  text-decoration:none;transform-style:preserve-3d;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.path .ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:var(--mist);color:var(--plum);margin-bottom:22px;transform:translateZ(30px)}
+.path h3{font-size:26px;margin-bottom:10px;transform:translateZ(24px)}
+.path p{color:var(--ink-2);font-size:16px}
+.path .go{display:inline-block;margin-top:20px;font-weight:600;color:var(--plum)}
+@media (max-width:860px){.paths{grid-template-columns:1fr}}
+
+/* areas */
+.areas{background:var(--dusk);color:#fff;position:relative;overflow:hidden}
+.areas .eyebrow{color:var(--gold)}
+.areas .head p{color:rgba(255,255,255,.72)}
+.area-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;perspective:1400px}
+.area{position:relative;border-radius:var(--radius);overflow:hidden;min-height:440px;display:flex;flex-direction:column;justify-content:flex-end;
+  transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1);background:#3a2148}
+.area img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.area:hover img{transform:scale(1.07)}
+.area::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(26,10,34,.92))}
+.area-body{position:relative;z-index:1;padding:28px}
+.area h3{font-size:30px;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{font-size:13px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);text-decoration:none;transition:background .2s}
+.chips a:hover{background:var(--gold);color:var(--dusk)}
+.more-areas{margin-top:40px;display:flex;flex-wrap:wrap;gap:10px}
+.more-areas a{padding:10px 18px;border:1px solid rgba(255,255,255,.25);border-radius:999px;text-decoration:none;font-size:15px;transition:all .2s}
+.more-areas a:hover{background:#fff;color:var(--dusk)}
+@media (max-width:960px){.area-grid{grid-template-columns:1fr}.area{min-height:340px}}
+
+/* team */
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.agent{text-align:left;min-width:0}
+.agent .ph{aspect-ratio:4/5;border-radius:var(--radius);overflow:hidden;background:var(--mist);margin-bottom:16px;box-shadow:var(--shadow)}
+.agent img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .8s}
+.agent:hover img{transform:scale(1.05)}
+.agent h3{font-size:23px}
+.agent .role{color:var(--plum);font-weight:600;font-size:14px;margin:4px 0 8px}
+.agent .ct{font-size:15px;color:var(--ink-2)}
+.agent .ct a{text-decoration:none;display:block;overflow-wrap:anywhere}
+.agent .ct a:hover{color:var(--plum)}
+@media (max-width:860px){.team-grid{grid-template-columns:repeat(2,1fr);gap:18px}.agent h3{font-size:19px}}
+
+/* reviews */
+.reviews{background:var(--mist)}
+.quotes{display:grid;grid-template-columns:1.25fr 1fr;gap:24px}
+.quote{background:#fff;border-radius:var(--radius);padding:38px;box-shadow:var(--shadow);position:relative}
+.quote.big{grid-row:span 2;background:var(--plum-deep);color:#fff}
+.quote::before{content:"\201C";font:700 90px/1 Fraunces,serif;color:var(--gold);position:absolute;top:18px;right:28px;opacity:.6}
+.quote blockquote{font:400 clamp(18px,2vw,23px)/1.5 Fraunces,serif}
+.quote.big blockquote{font-size:clamp(21px,2.4vw,28px)}
+.quote cite{display:block;margin-top:18px;font:600 14px Inter,sans-serif;font-style:normal;opacity:.7}
+.reviews .note{margin-top:28px;color:var(--ink-2);font-size:15px}
+@media (max-width:860px){.quotes{grid-template-columns:1fr}.quote.big{grid-row:auto}}
+
+/* contact */
+.contact-card{display:grid;grid-template-columns:1.1fr 1fr;border-radius:32px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.contact-card .l{padding:clamp(34px,5vw,64px);background:linear-gradient(150deg,var(--plum),var(--plum-deep));color:#fff}
+.contact-card .l h2{font-size:clamp(34px,4.6vw,54px)}
+.contact-card .l p{opacity:.85;margin:16px 0 30px}
+.contact-card .r{padding:clamp(34px,5vw,64px);display:grid;gap:26px;align-content:center}
+.contact-card dt{font:600 12px Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--plum)}
+.contact-card dd{font:600 22px/1.35 Fraunces,serif;margin-top:6px}
+.contact-card dd a{text-decoration:none}
+.contact-card dd a:hover{color:var(--plum)}
+@media (max-width:860px){.contact-card{grid-template-columns:1fr}}
+
+footer{padding:48px 0 120px;font-size:14px;color:var(--ink-2)}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+footer .badges{display:flex;gap:14px;align-items:center}
+footer .badges img{height:34px;width:auto;filter:invert(1) opacity(.55)}
+
+a[data-live]::after{content:" ↗";font-size:.85em;opacity:.7}
+a.btn[data-live]::after{content:"↗";margin-left:-.2em}
+.live-note{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:13.5px;opacity:.85}
+.live-note b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:rgba(232,184,106,.25);color:var(--gold);font-size:11px}
+/* sticky mobile call */
+.mcall{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;justify-content:center;
+  padding:16px;border-radius:16px;background:var(--gold);color:var(--dusk);font-weight:700;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+@media (max-width:860px){.mcall{display:flex}footer{padding-bottom:150px}}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  #ridges{display:none}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#main" aria-label="Virginia Mountain Realty home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 26 12 10l6 9 4-5 8 12z" fill="currentColor" opacity=".9"/><path d="M12 10l3 4.5-3-1.5-3 1.5z" fill="#e8b86a"/></svg>
+      Virginia Mountain Realty
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#search">Find a home</a></li>
+        <li><a href="#areas">Areas</a></li>
+        <li><a href="#team">Our realtors</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary call" href="tel:+12767287355">276-728-SELL</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-label="Introduction">
+    <div class="hero-photo" aria-hidden="true"></div>
+    <canvas id="ridges" aria-hidden="true"></canvas>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Hillsville, VA · Along the Blue Ridge Parkway</p>
+      <h1>Find your place in the <em>mountains.</em></h1>
+      <p>Homes, land and properties with a view across Carroll County, Grayson County, Fancy Gap and the Blue Ridge, from a local team that knows every hollow and ridge.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary magnetic" href="https://www.virginiamountainrealty.com/quick-search" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">Search homes for sale</a>
+        <a class="btn btn-ghost magnetic" href="tel:+12767287355">Call 276-728-SELL</a>
+      </div>
+      <p class="live-note">Links marked ↗ open the live MLS listings on your current site. They'd be built into the new site.</p>
+      <div class="areas-strip" aria-label="Areas served">
+        <span>Fancy Gap</span><span>Hillsville</span><span>Galax</span><span>Woodlawn</span><span>Dugspur</span><span>Grayson County</span><span>Floyd County</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="search">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">How can we help?</p>
+        <h2>Buying, selling, or just dreaming about a view.</h2>
+      </div>
+      <div class="paths">
+        <a class="path tilt reveal" href="https://www.virginiamountainrealty.com/quick-search" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">
+          <div class="ic"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.5-4.5"/></svg></div>
+          <h3>Search homes</h3>
+          <p>Easy home search broken down by area and price, plus map search and listings with virtual &amp; video tours.</p>
+          <span class="go">Start searching</span>
+        </a>
+        <a class="path tilt reveal" href="https://www.virginiamountainrealty.com/featured-listings" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">
+          <div class="ic"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21 10 8l5 8 3-4 4 9z"/></svg></div>
+          <h3>Properties with a view</h3>
+          <p>Browse our featured listings: mountain homes, residential lots and land near the Parkway.</p>
+          <span class="go">See featured listings</span>
+        </a>
+        <a class="path tilt reveal" href="https://www.virginiamountainrealty.com/contact-us" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">
+          <div class="ic"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-6h4v6"/></svg></div>
+          <h3>What's your home worth?</h3>
+          <p>Let us quickly and accurately assess your home's current value, with no obligation.</p>
+          <span class="go">Ask for a valuation</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Search by area</p>
+        <h2>From the Parkway to the New River.</h2>
+        <p>Pick a place to see what's for sale right now. ↗ Listings open in your current site's live MLS search, which would be built into the new site's design.</p>
+      </div>
+      <div class="area-grid">
+        <article class="area tilt reveal">
+          <img loading="lazy" src="https://idx-acnt-ihouseprd.b-cdn.net/AR862333/file_manager/SS%20Table%20Images/Brick%20House%202%20400%20X%20300.png" alt="Brick home for sale in Fancy Gap, VA">
+          <div class="area-body">
+            <h3>Fancy Gap</h3>
+            <div class="chips">
+              <a href="https://www.virginiamountainrealty.com/homes-for-sale-in-fancy-gap-va-1" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">All homes</a>
+              <a href="https://www.virginiamountainrealty.com/search-by-area" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">By price range</a>
+              <a href="https://www.virginiamountainrealty.com/map-search" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">Map</a>
+            </div>
+          </div>
+        </article>
+        <article class="area tilt reveal">
+          <img loading="lazy" src="https://idx-acnt-ihouseprd.b-cdn.net/AR862333/file_manager/SS%20Table%20Images/Hardwood%20Interior%20400%20X%20300.png" alt="Hardwood interior of a home in Carroll County, VA">
+          <div class="area-body">
+            <h3>Carroll County</h3>
+            <div class="chips">
+              <a href="https://www.virginiamountainrealty.com/homes-for-sale-in-carroll-county-va" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">All homes</a>
+              <a href="https://www.virginiamountainrealty.com/homes-for-sale-in-hillsville-va-1" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">Hillsville</a>
+              <a href="https://www.virginiamountainrealty.com/homes-for-sale-in-woodlawn-va-1" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">Woodlawn</a>
+              <a href="https://www.virginiamountainrealty.com/homes-for-sale-in-dugspur-va" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">Dugspur</a>
+            </div>
+          </div>
+        </article>
+        <article class="area tilt reveal">
+          <img loading="lazy" src="https://idx-acnt-ihouseprd.b-cdn.net/AR862333/file_manager/SS%20Table%20Images/ULTRAMODER%20BED%20400%20X%20300.png" alt="Bedroom in a home for sale in Grayson County, VA">
+          <div class="area-body">
+            <h3>Grayson County</h3>
+            <div class="chips">
+              <a href="https://www.virginiamountainrealty.com/homes-for-sale-in-grayson-county-va" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">All homes</a>
+              <a href="https://www.virginiamountainrealty.com/homes-for-sale-in-galax-va" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">Galax</a>
+              <a href="https://www.virginiamountainrealty.com/search-by-area" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">By price</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="more-areas reveal">
+        <a href="https://www.virginiamountainrealty.com/homes-for-sale-in-floyd-county-va" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">Floyd County</a>
+        <a href="https://www.virginiamountainrealty.com/homes-for-sale-in-patrick-county-va" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">Patrick County</a>
+        <a href="https://www.virginiamountainrealty.com/homes-for-sale-in-pulaski-county-va" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">Pulaski County</a>
+        <a href="https://www.virginiamountainrealty.com/homes-for-sale-in-wythe-county-va-1" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">Wythe County</a>
+        <a href="https://www.virginiamountainrealty.com/commercial-search" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">Commercial</a>
+        <a href="https://www.virginiamountainrealty.com/map-search" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">Map search</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Meet the realtors</p>
+        <h2>Local people, on your side.</h2>
+      </div>
+      <div class="team-grid">
+        <div class="agent reveal">
+          <div class="ph"><img loading="lazy" src="https://idx-acnt-ihouseprd.b-cdn.net/AR862333/file_manager/Agents/Toni%20Profile%20Pic%202021.jpg" alt="Toni McSwain"></div>
+          <h3>Toni McSwain</h3><p class="role">Broker / Owner</p>
+          <p class="ct"><a href="tel:+12767689218">276 768-9218</a><a href="mailto:ToniSellsVirginia@gmail.com">ToniSellsVirginia@gmail.com</a></p>
+        </div>
+        <div class="agent reveal">
+          <div class="ph"><img loading="lazy" src="https://idx-acnt-ihouseprd.b-cdn.net/AR862333/file_manager/Agents/Delores%20Profile%20Pic%202022.jpg" alt="Delores Boone"></div>
+          <h3>Delores Boone</h3><p class="role">REALTOR®</p>
+          <p class="ct"><a href="https://www.virginiamountainrealty.com/delores-boone" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">View profile</a></p>
+        </div>
+        <div class="agent reveal">
+          <div class="ph"><img loading="lazy" src="https://idx-acnt-ihouseprd.b-cdn.net/AR862333/file_manager/Agents/Paige%20Profile%20Pic%202022.jpg" alt="Paige Harris"></div>
+          <h3>Paige Harris</h3><p class="role">REALTOR®</p>
+          <p class="ct"><a href="tel:+12766924444">276 692-4444</a><a href="mailto:paigeisselling@gmail.com">paigeisselling@gmail.com</a></p>
+        </div>
+        <div class="agent reveal">
+          <div class="ph"><img loading="lazy" src="https://idx-acnt-ihouseprd.b-cdn.net/AR862333/file_manager/Agents/Chris_Profile_Pic_.jpg" alt="Chris Davis"></div>
+          <h3>Chris Davis</h3><p class="role">REALTOR®</p>
+          <p class="ct"><a href="tel:+12762332362">276 233-2362</a><a href="mailto:sold@cdsellsva.com">sold@cdsellsva.com</a></p>
+        </div>
+        <div class="agent reveal">
+          <div class="ph"><img loading="lazy" src="https://idx-acnt-ihouseprd.b-cdn.net/AR862333/file_manager/Agents/HeatherGallimore.jpg" alt="Heather Gallimore"></div>
+          <h3>Heather Gallimore</h3><p class="role">REALTOR® &amp; ABR</p>
+          <p class="ct"><a href="https://www.virginiamountainrealty.com/heather-gallimore-realtor" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">View profile</a></p>
+        </div>
+        <div class="agent reveal">
+          <div class="ph"><img loading="lazy" src="https://idx-acnt-ihouseprd.b-cdn.net/AR862333/file_manager/Agents/AmiePhillips.JPG" alt="Amie Phillips"></div>
+          <h3>Amie Phillips</h3><p class="role">REALTOR®</p>
+          <p class="ct"><a href="https://www.virginiamountainrealty.com/about-us" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">View profile</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="eyebrow">Zillow &amp; Google reviews</p>
+        <h2>In our clients' words.</h2>
+      </div>
+      <div class="quotes">
+        <figure class="quote big reveal">
+          <blockquote>"She knew we lived five hours away and had lined everything up for us so that things went smoothly and swiftly. My search is over now… Give Toni a call. She won't let you down."</blockquote>
+          <cite>cita316</cite>
+        </figure>
+        <figure class="quote reveal">
+          <blockquote>"As a veteran just getting off active duty she assisted me immensely. I recommend her to anyone seriously wanting to buy a home and or land."</blockquote>
+          <cite>Joseph Silvis</cite>
+        </figure>
+        <figure class="quote reveal">
+          <blockquote>"After listing our home, it was under contract in less than two months."</blockquote>
+          <cite>hartts2</cite>
+        </figure>
+      </div>
+      <p class="note reveal">Read more reviews by searching "Toni McSwain" or "Virginia Mountain Realty" on Google or Zillow.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-card reveal">
+        <div class="l">
+          <p class="eyebrow" style="color:var(--gold)">Let's talk</p>
+          <h2>Have a question? Let's get in touch.</h2>
+          <p>Call the office, stop by in Hillsville, or send us a message. We'll help you buy, sell, or just learn the area.</p>
+          <a class="btn btn-primary magnetic" href="tel:+12767287355">Call 276-728-SELL</a>
+        </div>
+        <dl class="r">
+          <div><dt>Office</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=453+West+Stuart+Dr+Hillsville+VA+24343" target="_blank" rel="noopener">453 West Stuart Dr<br>Hillsville, VA 24343</a></dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+12767287355">276-728-SELL (7355)</a></dd></div>
+          <div><dt>Message</dt><dd><a href="https://www.virginiamountainrealty.com/contact-us" target="_blank" rel="noopener" data-live title="Opens the live listings on your current site">Contact form</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap row">
+    <p>© Virginia Mountain Realty · 453 West Stuart Dr, Hillsville, VA 24343 · Member, Southwest Virginia Association of REALTORS®</p>
+    <div class="badges">
+      <img src="https://library-ihouseprd.b-cdn.net/designations/small/white/equal-housing-opportunity.png" alt="Equal Housing Opportunity">
+      <img src="https://library-ihouseprd.b-cdn.net/designations/small/white/realtor.png" alt="REALTOR®">
+      <img src="https://library-ihouseprd.b-cdn.net/designations/small/white/mls.png" alt="MLS">
+    </div>
+  </div>
+</footer>
+
+<a class="mcall" href="tel:+12767287355">📞 Call 276-728-SELL</a>
+
+<script>
+// header, reveals, tilt, magnetic buttons (no dependencies)
+const header=document.getElementById('top');
+addEventListener('scroll',()=>header.classList.toggle('solid',scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+const fine=matchMedia('(pointer:fine)').matches, calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(fine&&!calm){
+  document.querySelectorAll('.tilt').forEach(el=>{
+    el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      el.style.transform=`rotateY(${x*10}deg) rotateX(${-y*10}deg) translateY(-6px)`});
+    el.addEventListener('mouseleave',()=>el.style.transform='');
+  });
+  document.querySelectorAll('.magnetic').forEach(b=>{
+    b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});
+    b.addEventListener('mouseleave',()=>b.style.transform='');
+  });
+}
+</script>
+<script type="module">
+// 3D hero: layered Blue Ridge ridgelines receding into dusk haze, with drifting fireflies.
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const THREE=await import('https://unpkg.com/three@0.170.0/build/three.module.js');
+  const canvas=document.getElementById('ridges'), hero=canvas.parentElement;
+  const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});
+  renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+  const scene=new THREE.Scene();
+  scene.fog=new THREE.Fog(0xc9779a,8,46);
+  const camera=new THREE.PerspectiveCamera(50,1,.1,100);
+  camera.position.set(0,2.2,10);
+
+  // smooth value noise for natural ridgelines
+  const h=(n)=>{const s=Math.sin(n*127.1)*43758.5453;return s-Math.floor(s)};
+  const noise=(x)=>{const i=Math.floor(x),f=x-i,u=f*f*(3-2*f);return h(i)*(1-u)+h(i+1)*u};
+  const ridge=(x,seed)=>noise(x*.18+seed)*3.2+noise(x*.45+seed*2)*1.1+noise(x*1.3+seed*3)*.3;
+
+  const colors=[0x2a1736,0x3b1d4a,0x55296a,0x7a3d86,0x9c5893,0xbd7a9c];
+  const layers=[];
+  colors.forEach((c,i)=>{
+    const z=-i*6.5, W=90, seg=220, seed=i*7.3+1;
+    const shape=new THREE.Shape();
+    shape.moveTo(-W/2,-12);
+    for(let s=0;s<=seg;s++){const x=-W/2+W*s/seg;shape.lineTo(x,ridge(x,seed)*(1+i*.18)-1.2+i*.55)}
+    shape.lineTo(W/2,-12);
+    const mesh=new THREE.Mesh(new THREE.ShapeGeometry(shape),new THREE.MeshBasicMaterial({color:c,fog:true}));
+    mesh.position.z=z; mesh.renderOrder=-i;
+    scene.add(mesh); layers.push(mesh);
+  });
+
+  // fireflies
+  const N=160, pos=new Float32Array(N*3), seeds=new Float32Array(N);
+  for(let i=0;i<N;i++){pos[i*3]=(Math.random()-.5)*30;pos[i*3+1]=Math.random()*4-1;pos[i*3+2]=Math.random()*-14+4;seeds[i]=Math.random()*100}
+  const g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.BufferAttribute(pos,3));
+  const dot=document.createElement('canvas');dot.width=dot.height=64;const cx=dot.getContext('2d');
+  const grd=cx.createRadialGradient(32,32,0,32,32,32);grd.addColorStop(0,'rgba(255,230,170,1)');grd.addColorStop(1,'rgba(255,200,120,0)');
+  cx.fillStyle=grd;cx.fillRect(0,0,64,64);
+  const flies=new THREE.Points(g,new THREE.PointsMaterial({size:.22,map:new THREE.CanvasTexture(dot),transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,fog:false}));
+  scene.add(flies);
+
+  const resize=()=>{const w=hero.clientWidth,hh=hero.clientHeight;renderer.setSize(w,hh,false);camera.aspect=w/hh;camera.fov=w<700?62:50;camera.updateProjectionMatrix()};
+  addEventListener('resize',resize);resize();
+
+  let mx=0,my=0,sy=0;
+  addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5},{passive:true});
+  addEventListener('scroll',()=>{sy=Math.min(scrollY/innerHeight,1)},{passive:true});
+
+  let visible=true,running=false,t0=performance.now();
+  new IntersectionObserver(([e])=>{visible=e.isIntersecting;kick()}).observe(hero);
+  document.addEventListener('visibilitychange',kick);
+  function kick(){if(visible&&!document.hidden&&!running){running=true;requestAnimationFrame(loop)}}
+  function loop(now){
+    if(!visible||document.hidden){running=false;return}
+    const t=(now-t0)/1000;
+    camera.position.x+=(mx*2.4-camera.position.x)*.04;
+    camera.position.y+=(2.2-my*1.2+sy*1.5-camera.position.y)*.04;
+    camera.lookAt(0,1.2-sy*.8,-12);
+    layers.forEach((l,i)=>l.position.x=Math.sin(t*.05+i)*.4*(i+1)*.3);
+    const p=g.attributes.position.array;
+    for(let i=0;i<N;i++){p[i*3]+=Math.sin(t*.6+seeds[i])*.004;p[i*3+1]+=Math.cos(t*.5+seeds[i]*1.7)*.003}
+    g.attributes.position.needsUpdate=true;
+    flies.material.opacity=.7+Math.sin(t*2)*.2;
+    renderer.render(scene,camera);
+    requestAnimationFrame(loop);
+  }
+  kick();
+}
+</script>
+
+<div id="concept-banner" style="position:fixed;left:12px;bottom:12px;z-index:2147483647;max-width:340px;
+font:13px/1.45 system-ui,sans-serif;background:rgba(10,12,20,.92);color:#fff;padding:10px 14px;
+border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.35)">
+<b>Free concept redesign</b> of Virginia Mountain Realty's website by <a href="https://olamideadeniyi17.github.io/olamideadeniyi17-github.io/" style="color:#7fb0ff">Waris Adebayo</a>.
+Not affiliated with or published by Virginia Mountain Realty. <a href="#" onclick="this.parentNode.remove();return false"
+style="color:#aaa">Hide</a></div>
+</body>
+</html>
